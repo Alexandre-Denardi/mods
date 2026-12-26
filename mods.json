@@ -1,0 +1,36 @@
+{
+  "autor": "Xande",
+  "mods": [
+    {
+      "id": "dirttrain",
+      "nome": "DirtTrain",
+      "jogo": "Dirt Town",
+      "versao": "b1.1",
+      "data": "2026-12-26",
+      "resumo": "Ferrovia de verdade no Dirt Town: marque a linha com estacas, monte os trilhos e leve minério de trem.",
+      "download": "https://www.nexusmods.com/dirttown/mods/756",
+      "historico": [
+        {
+          "versao": "b1.1",
+          "data": "2026-12-26",
+          "itens": [
+            "Um .zip só para o Vortex e para a instalação à mão.",
+            "Corrigido: o Vortex colocava a locomotiva e os vagões na pasta errada.",
+            "As vias são gravadas no perfil do jogo, para a nuvem da Steam levar.",
+            "As marcas do greide acompanham a curva do trilho."
+          ]
+        },
+        {
+          "versao": "b1.0",
+          "data": "2026-12-26",
+          "itens": [
+            "Primeira versão beta pública.",
+            "Via montada a pé, sobre as estacas do jogo, com curva, rampa e desvio.",
+            "Locomotiva, vagão de descarga e vagão construtor.",
+            "A obra do construtor gasta cascalho conforme a área aberta para o leito."
+          ]
+        }
+      ]
+    }
+  ]
+}
