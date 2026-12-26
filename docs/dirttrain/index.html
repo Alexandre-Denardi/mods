@@ -1,225 +1,234 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DirtTrain b1.1: documentação</title>
-<meta name="description" content="Ferrovia de verdade no Dirt Town: marque a linha com estacas, monte os trilhos e leve minério de trem.">
+<title>DirtTrain b1.1: guide</title>
+<meta name="description" content="A real railway in Dirt Town: mark the line with stakes, lay the track and haul your ore by train.">
+<link rel="canonical" href="https://mods.skydev.app/dirttrain/">
+<link rel="alternate" hreflang="en" href="https://mods.skydev.app/dirttrain/">
+<link rel="alternate" hreflang="pt" href="https://mods.skydev.app/pt/dirttrain/">
+<link rel="alternate" hreflang="x-default" href="https://mods.skydev.app/dirttrain/">
+<meta property="og:title" content="DirtTrain">
+<meta property="og:description" content="A real railway in Dirt Town: mark the line with stakes, lay the track and haul your ore by train.">
+<meta property="og:image" content="https://mods.skydev.app/img/dirttrain.png">
+<script src="../idioma.js" data-idioma="en" data-en="../dirttrain/index.html" data-pt="../pt/dirttrain/index.html"></script>
 <link rel="stylesheet" href="../estilo.css">
 </head>
 <body>
 <header class="ceu">
   <div class="largo">
-    <nav><a href="../index.html">Mods do Xande</a></nav>
+    <div class="topo"><nav><a href="../index.html">Xande's mods</a></nav><div class="idiomas" role="group" aria-label="Language"><a href="../dirttrain/index.html" lang="en" hreflang="en" data-escolhe="en" aria-current="true">English</a><a href="../pt/dirttrain/index.html" lang="pt-BR" hreflang="pt-BR" data-escolhe="pt">Português</a></div></div>
     <h1>DirtTrain</h1>
-    <p class="abre">Ferrovia de verdade no Dirt Town: marque a linha com estacas, monte os trilhos e leve minério de trem.</p>
-    <p class="acoes"><a class="botao" href="https://www.nexusmods.com/dirttown/mods/756">Baixar no Nexus Mods</a> <span>Versão b1.1 (beta), 26/12/2026</span></p>
+    <p class="abre">A real railway in Dirt Town: mark the line with stakes, lay the track and haul your ore by train.</p>
+    <p class="acoes"><a class="botao" href="https://www.nexusmods.com/dirttown/mods/756">Download on Nexus Mods</a> <span>Version b1.1 (beta), December 26, 2026</span></p>
   </div>
-  <img class="trem" src="../img/trem.png" width="2400" height="310" alt="Vagão construtor, locomotiva e dois vagões de descarga sobre os trilhos">
+  <img class="trem" src="../img/trem.png" width="2400" height="310" alt="Track builder wagon, locomotive and two unloading wagons on the rails">
 </header>
 <div class="largo corpo">
-<nav class="linha" aria-label="Partes da documentação"><ol>
-<li><a href="#requisitos">Requisitos</a></li>
-<li><a href="#instalar">Instalar</a></li>
-<li><a href="#primeira-via">Montar a primeira via</a></li>
-<li><a href="#cores">Cores e limites da via</a></li>
-<li><a href="#dirigir">Dirigir o trem</a></li>
-<li><a href="#frota">Locomotiva e vagões</a></li>
-<li><a href="#construtor">Construir com o trem</a></li>
-<li><a href="#desvios">Fazer desvios</a></li>
-<li><a href="#teclas">Teclas</a></li>
-<li><a href="#problemas">Resolver problemas</a></li>
-<li><a href="#limites">Limites da beta</a></li>
-<li><a href="#atualizar">Atualizar ou remover</a></li>
-<li><a href="#versoes">Versões e créditos</a></li>
+<nav class="linha" aria-label="Guide sections"><ol>
+<li><a href="#requirements">Requirements</a></li>
+<li><a href="#install">Install</a></li>
+<li><a href="#first-track">Lay your first track</a></li>
+<li><a href="#colors">Track colors and limits</a></li>
+<li><a href="#driving">Drive the train</a></li>
+<li><a href="#rolling-stock">Locomotive and wagons</a></li>
+<li><a href="#builder">Build with the train</a></li>
+<li><a href="#switches">Make switches</a></li>
+<li><a href="#keys">Keys</a></li>
+<li><a href="#troubleshooting">Troubleshooting</a></li>
+<li><a href="#limits">Beta limits</a></li>
+<li><a href="#update">Update or remove</a></li>
+<li><a href="#versions">Versions and credits</a></li>
 </ol></nav>
 <main class="guia">
 
-<section id="requisitos">
-<h2>Requisitos</h2>
+<section id="requirements">
+<h2>Requirements</h2>
 <ul>
-<li>Dirt Town na Steam, para Windows, na build <b>27535554</b> (identificada como <code>8bc760ee0dcf</code>). O mod depende dessa versão: depois de uma atualização do jogo, espere uma versão nova do DirtTrain.</li>
-<li><a href="https://www.nexusmods.com/dirttown/mods/87">Dirt Town Mod Loader</a> 4.1.1 ou mais novo, de veilednet. Ele não vem junto com o DirtTrain.</li>
-<li>Partida de um jogador. O multiplayer ainda não foi testado.</li>
+<li>Dirt Town on Steam, for Windows, build <b>27535554</b> (identified as <code>8bc760ee0dcf</code>). The mod depends on that build: after a game update, wait for a new version of DirtTrain.</li>
+<li><a href="https://www.nexusmods.com/dirttown/mods/87">Dirt Town Mod Loader</a> 4.1.1 or newer, by veilednet. It is not included with DirtTrain.</li>
+<li>Single-player. Multiplayer has not been tested.</li>
 </ul>
 </section>
 
-<section id="instalar">
-<h2>Instalar</h2>
-<p class="aviso"><b>Copie seus saves antes.</b> Eles ficam em <code>%APPDATA%\Dirt Town</code>. Esta é uma versão beta: experimente primeiro em um mapa novo.</p>
-<p>Feche o jogo e escolha um dos dois caminhos. O arquivo é o mesmo.</p>
-<h3>Pelo Vortex</h3>
+<section id="install">
+<h2>Install</h2>
+<p class="aviso"><b>Back up your saves first.</b> They are in <code>%APPDATA%\Dirt Town</code>. This is a beta: try it on a new map before using it on one you care about.</p>
+<p>Close the game and choose one of the two ways. The file is the same.</p>
+<h3>With Vortex</h3>
 <ol class="passos">
-<li><b>Prepare o Vortex.</b> Instale a extensão do Dirt Town que ele oferece e reinicie o Vortex.</li>
-<li><b>Instale o mod loader pelo aviso.</b> Quando o Vortex avisar que falta o DirtTownModLoader, escolha instalar. Não baixe o loader pela página dele no Nexus com o Vortex: por ali falta o arquivo principal.</li>
-<li><b>Instale o DirtTrain.</b> Na <a href="https://www.nexusmods.com/dirttown/mods/756">página do DirtTrain no Nexus</a>, abra a aba Files e clique em Mod manager download. Depois, ative o mod no Vortex.</li>
+<li><b>Set up Vortex.</b> Install the Dirt Town extension it offers, then restart Vortex.</li>
+<li><b>Install the mod loader from the notice.</b> When Vortex says that DirtTownModLoader is missing, choose to install it. Do not get the loader from its Nexus page through Vortex: the main file is missing that way.</li>
+<li><b>Install DirtTrain.</b> On the <a href="https://www.nexusmods.com/dirttown/mods/756">DirtTrain page on Nexus</a>, open the Files tab and click Mod manager download. Then enable the mod in Vortex.</li>
 </ol>
-<h3>À mão</h3>
+<h3>By hand</h3>
 <ol class="passos">
-<li><b>Abra a pasta do jogo.</b> Na Steam, clique com o botão direito no Dirt Town e escolha Gerenciar, Explorar arquivos locais.</li>
-<li><b>Instale o mod loader.</b> Coloque o <code>version.dll</code> dele ao lado do <code>dirttown.exe</code>.</li>
-<li><b>Extraia o .zip do DirtTrain</b> nessa mesma pasta, a do <code>dirttown.exe</code>.</li>
+<li><b>Open the game folder.</b> In Steam, right-click Dirt Town and choose Manage, Browse local files.</li>
+<li><b>Install the mod loader.</b> Put its <code>version.dll</code> beside <code>dirttown.exe</code>.</li>
+<li><b>Extract the DirtTrain .zip</b> into that same folder, the one with <code>dirttown.exe</code>.</li>
 </ol>
-<h3>Confira antes de jogar</h3>
-<p>Abra o jogo só até o menu. Ele deve mostrar “Mod Loader active”, e a página MODS deve aceitar o DirtTrain. O loader copia o trem e os vagões para o seu perfil.</p>
-<p><b>Se você instalou a b1.0 à mão,</b> apague antes a pasta <code>trem_via</code> antiga de <code>%APPDATA%\Dirt Town\(número do seu perfil)\mods</code>.</p>
-<p class="aviso"><b>Se o jogo recusar o mod, não abra o mapa.</b> Um mapa salvo sem o mod carregado pode perder a carga dos vagões.</p>
+<h3>Check before you play</h3>
+<p>Start the game and stop at the menu. It should show “Mod Loader active”, and the MODS page should accept DirtTrain. The loader copies the train and wagons to your profile.</p>
+<p><b>If you installed b1.0 by hand,</b> first delete the old <code>trem_via</code> folder from <code>%APPDATA%\Dirt Town\(your profile number)\mods</code>.</p>
+<p class="aviso"><b>If the game refuses the mod, do not open the map.</b> A map saved without the mod loaded can lose the load in the wagons.</p>
 </section>
 
-<section id="primeira-via">
-<h2>Montar a primeira via</h2>
-<p>A via é montada a pé, em cima das estacas de greide do próprio jogo.</p>
+<section id="first-track">
+<h2>Lay your first track</h2>
+<p>You lay track on foot, over the game's own grade stakes.</p>
 <ol class="passos">
-<li><b>Marque a linha.</b> Pegue as estacas com <kbd>5</kbd> e finque pelo menos duas. O trilho passa por elas em curva suave.</li>
-<li><b>Ligue o modo trilho.</b> Aperte <kbd>Ctrl+T</kbd>, a pé. O projeto do trilho aparece no chão, com comprimento, curva e rampa. O modo se desliga quando você fecha o jogo.</li>
-<li><b>Prepare o chão.</b> Nivele e ponha cascalho até o projeto sair do vermelho. Com <kbd>E</kbd>, no modo trilho, o greide das máquinas passa a seguir a curva e a altura do trilho, e não a reta entre as estacas.</li>
-<li><b>Ajuste a altura, se precisar.</b> <kbd>.</kbd> sobe e <kbd>,</kbd> desce a linha 5 cm por toque.</li>
-<li><b>Compre módulos de via.</b> O Módulo de via 10 m fica na aba Materiais da loja, por $700. Puxe com a corrente até ficar a menos de 15 m de você.</li>
-<li><b>Monte.</b> <kbd>Ctrl+Enter</kbd> gasta um módulo e monta o trecho verde, de 10,8 m. O módulo completa o cascalho que faltar até a altura da linha.</li>
-<li><b>Ponha o trem.</b> Leve a locomotiva até 5 m do trilho, solte do reboque e aperte <kbd>Ctrl+Y</kbd> perto dela. Faça o mesmo com cada vagão.</li>
+<li><b>Mark the line.</b> Take the stakes with <kbd>5</kbd> and plant at least two. The track runs through them in a smooth curve.</li>
+<li><b>Turn on track mode.</b> Press <kbd>Ctrl+T</kbd> on foot. A preview of the track appears on the ground, with its length, curve and slope. Track mode turns off when you close the game.</li>
+<li><b>Prepare the ground.</b> Level it and add gravel until the preview is no longer red. With <kbd>E</kbd>, in track mode, your machines' grade follows the curve and height of the track instead of the straight line between stakes.</li>
+<li><b>Adjust the height if you need to.</b> <kbd>.</kbd> raises and <kbd>,</kbd> lowers the line by 5 cm per press.</li>
+<li><b>Buy track modules.</b> The 10 m track module (“Modulo de via 10 m”) is under Materials in the shop, for $700. Drag it with the chain until it is within 15 m of you.</li>
+<li><b>Lay the track.</b> <kbd>Ctrl+Enter</kbd> uses one module and lays the green stretch, 10.8 m long. The module adds any gravel missing up to the height of the line.</li>
+<li><b>Put the train on.</b> Bring the locomotive within 5 m of the track, unhitch it and press <kbd>Ctrl+Y</kbd> beside it. Do the same with each wagon.</li>
 </ol>
-<p>Para corrigir um trecho, <kbd>Ctrl+Delete</kbd> desmonta o trilho a até 3 m de você. O módulo gasto não volta.</p>
-<p>Sem estacas, também dá para apertar <kbd>Ctrl+Y</kbd> ao lado de um módulo: ele é montado na ponta de via mais próxima, a até 15 m, ou ali mesmo.</p>
+<p>To fix a stretch, <kbd>Ctrl+Delete</kbd> removes the track within 3 m of you. You do not get the module back.</p>
+<p>You can also do without stakes: press <kbd>Ctrl+Y</kbd> beside a module and it is laid at the nearest end of track, up to 15 m away, or right where it is.</p>
 </section>
 
-<section id="cores">
-<h2>Cores e limites da via</h2>
+<section id="colors">
+<h2>Track colors and limits</h2>
 <ul class="cores">
-<li style="--c:var(--azul)"><b>Azul</b>Pode ser montado.</li>
-<li style="--c:var(--verde)"><b>Verde</b>É o próximo trecho a montar.</li>
-<li style="--c:var(--vermelho)"><b>Vermelho</b>O chão ou a linha não serve.</li>
-<li style="--c:var(--laranja)"><b>Laranja</b>É o problema mais perto de você.</li>
+<li style="--c:var(--azul)"><b>Blue</b>Can be laid.</li>
+<li style="--c:var(--verde)"><b>Green</b>The next stretch to be laid.</li>
+<li style="--c:var(--vermelho)"><b>Red</b>The ground or the line does not fit.</li>
+<li style="--c:var(--laranja)"><b>Orange</b>The problem nearest to you.</li>
 </ul>
 <div class="rolar"><table>
-<tr><th>O que é conferido</th><th>Limite</th></tr>
-<tr><td>Raio da curva</td><td>15 m ou mais</td></tr>
-<tr><td>Rampa</td><td>até 35%</td></tr>
-<tr><td>Cascalho</td><td>5 cm ou mais, com até 10 cm de terra por cima</td></tr>
-<tr><td>Degrau no chão</td><td>até 15 cm</td></tr>
-<tr><td>Chão acima ou abaixo da linha</td><td>até 20 cm</td></tr>
-<tr><td>Sulco ou monte isolado</td><td>até 30 cm</td></tr>
+<tr><th>What is checked</th><th>Limit</th></tr>
+<tr><td>Curve radius</td><td>15 m or more</td></tr>
+<tr><td>Slope</td><td>up to 35%</td></tr>
+<tr><td>Gravel</td><td>5 cm or more, with up to 10 cm of dirt on top</td></tr>
+<tr><td>Step in the ground</td><td>up to 15 cm</td></tr>
+<tr><td>Ground above or below the line</td><td>up to 20 cm</td></tr>
+<tr><td>Single rut or bump</td><td>up to 30 cm</td></tr>
 </table></div>
-<p>Uma linha que começa a até 4 m de uma ponta solta emenda nela, na mesma direção.</p>
+<p>A line that starts within 4 m of a loose end joins it, in the same direction.</p>
 </section>
 
-<section id="dirigir">
-<h2>Dirigir o trem</h2>
-<p>Entre na locomotiva. <kbd>W</kbd> acelera, <kbd>S</kbd> freia e depois dá ré. <kbd>Espaço</kbd> prende o freio de mão com um toque e solta com outro. A velocidade (m/s) e a carga (t) aparecem no painel do jogo.</p>
+<section id="driving">
+<h2>Drive the train</h2>
+<p>Get into the locomotive. <kbd>W</kbd> accelerates, <kbd>S</kbd> brakes and then reverses. <kbd>Space</kbd> sets the parking brake with one press and releases it with another. Speed (m/s) and load (t) appear on the game's panel.</p>
 <ul>
-<li>A máxima é 65 km/h. A essa velocidade, o trem precisa de uns 65 m para parar.</li>
-<li>Ele freia sozinho antes do fim da via, mas não antes das curvas. Entre devagar em curva fechada para não perder carga.</li>
-<li>Terra acima do trilho freia o trem e pode parar. Trilho sem apoio embaixo também.</li>
-<li>Uma batida forte corta o motor. Solte o acelerador para ele voltar.</li>
-<li>Com <kbd>T</kbd>, a locomotiva engata ou solta o vagão encostado. A pé, <kbd>T</kbd> une ou separa dois vagões próximos.</li>
+<li>Top speed is 65 km/h. At that speed the train needs about 65 m to stop.</li>
+<li>It brakes on its own before the end of the track, but not before curves. Take tight curves slowly so you do not lose your load.</li>
+<li>Dirt above the rail slows the train and can stop it. So does track with no support underneath.</li>
+<li>A hard collision cuts the engine. Release the throttle to get it back.</li>
+<li>In the locomotive, <kbd>T</kbd> couples or uncouples the wagon touching it. On foot, <kbd>T</kbd> joins or separates two nearby wagons.</li>
 </ul>
 </section>
 
-<section id="frota">
-<h2>Locomotiva e vagões</h2>
-<p>Tudo é vendido na loja do jogo. Depois de anexado, o carro não sai mais do trilho.</p>
+<section id="rolling-stock">
+<h2>Locomotive and wagons</h2>
+<p>Everything is sold in the game's shop, under its Portuguese name for now. Once on the rails, a vehicle does not leave them.</p>
 <div class="frota">
-<div><img src="../img/locomotiva.png" alt="Locomotiva vermelha a diesel"><h3>Locomotiva</h3><p>$50.000, 20 t</p><p>Puxa até 10 vagões. O engate fica na traseira.</p></div>
-<div><img src="../img/descarga.png" alt="Vagão laranja com esteira lateral"><h3>Vagão de descarga</h3><p>$25.000, 9 t vazio, 17,7 m³</p><p>Leva minério ou cascalho. Uma esteira embaixo joga a carga ao lado da via. Ligue pelo painel do vagão, a pé.</p></div>
-<div><img src="../img/construtor.png" alt="Vagão construtor amarelo com pórtico e lâmina"><h3>Vagão construtor</h3><p>$30.000, 14 t</p><p>Vai na frente da locomotiva e estende a via.</p></div>
-<div><img src="../img/modulo.png" alt="Trecho de trilho com dormentes"><h3>Módulo de via 10 m</h3><p>$700, 1,4 t</p><p>Trilhos e dormentes para 10,8 m de via.</p></div>
+<div><img src="../img/locomotiva.png" alt="Red diesel locomotive"><h3>Locomotive</h3><p>In the shop: “Locomotiva”</p><p>$50,000, 20 t</p><p>Pulls up to 10 wagons. The coupling is at the rear.</p></div>
+<div><img src="../img/descarga.png" alt="Orange wagon with a side belt"><h3>Unloading wagon</h3><p>In the shop: “Vagao de descarga”</p><p>$25,000, 9 t empty, 17.7 m³</p><p>Carries ore or gravel. A belt underneath throws the load beside the track. Turn it on from the wagon's panel, on foot.</p></div>
+<div><img src="../img/construtor.png" alt="Yellow track builder wagon with a gantry and blade"><h3>Track builder wagon</h3><p>In the shop: “Vagao construtor de via”</p><p>$30,000, 14 t</p><p>Goes ahead of the locomotive and extends the track.</p></div>
+<div><img src="../img/modulo.png" alt="Section of track with sleepers"><h3>10 m track module</h3><p>In the shop: “Modulo de via 10 m”</p><p>$700, 1.4 t</p><p>Rails and sleepers for 10.8 m of track.</p></div>
 </div>
 </section>
 
-<section id="construtor">
-<h2>Construir com o trem</h2>
-<p>O vagão construtor dispensa os módulos. Ele usa o cascalho e o minério de ferro (ironstone) que estão nos vagões.</p>
+<section id="builder">
+<h2>Build with the train</h2>
+<p>The builder wagon does not need modules. It uses the gravel and iron ore (ironstone) carried in the wagons.</p>
 <ol class="passos">
-<li><b>Prepare o leito.</b> Escave e nivele o chão 15 cm abaixo da linha do trilho. A obra aceita de 5 a 35 cm.</li>
-<li><b>Monte o trem.</b> O construtor vai na frente da locomotiva, e os vagões com cascalho e minério vão atrás.</li>
-<li><b>Ligue a obra.</b> Pare na ponta da via e aperte <kbd>B</kbd> na locomotiva.</li>
-<li><b>Empurre para a frente.</b> A via cresce 2,4 m por vez, seguindo as estacas. Sem estacas, ela segue reto. <kbd>B</kbd> desliga.</li>
+<li><b>Prepare the bed.</b> Dig and level the ground 15 cm below the track line. The builder accepts 5 to 35 cm.</li>
+<li><b>Put the train together.</b> The builder goes ahead of the locomotive, and the wagons with gravel and ore go behind.</li>
+<li><b>Start building.</b> Stop at the end of the track and press <kbd>B</kbd> in the locomotive.</li>
+<li><b>Push forward.</b> The track grows 2.4 m at a time, following the stakes. Without stakes it goes straight. <kbd>B</kbd> turns it off.</li>
 </ol>
-<p>Cada metro gasta 240 kg de minério de ferro. O gasto de cascalho é um percentual do volume da área aberta para o leito. Onde já existe cascalho na altura certa, a obra não gasta cascalho.</p>
+<p>Each meter uses 240 kg of iron ore. The gravel used is a percentage of the volume of the area opened for the bed. Where there is already gravel at the right height, the builder uses none.</p>
 </section>
 
-<section id="desvios">
-<h2>Fazer desvios</h2>
+<section id="switches">
+<h2>Make switches</h2>
 <ul>
-<li><b>Com estacas:</b> comece ou termine a linha a até 2,5 m do meio de um trilho. A via sai dele em curva. Uma linha também pode voltar para ela mesma e formar um retorno.</li>
-<li><b>Com o construtor:</b> com a obra ligada e perto de um desvio marcado com estacas, aperte <kbd>A</kbd> ou <kbd>D</kbd> para montar a entrada.</li>
-<li><b>Dirigindo:</b> <kbd>A</kbd> e <kbd>D</kbd> escolhem o lado do próximo entroncamento, a até 120 m. O lado escolhido fica verde e continua valendo até você trocar.</li>
+<li><b>With stakes:</b> start or end the line within 2.5 m of the middle of a track. The new track curves out of it. A line can also come back to itself and form a loop.</li>
+<li><b>With the builder:</b> while building, near a switch marked with stakes, press <kbd>A</kbd> or <kbd>D</kbd> to lay its entry.</li>
+<li><b>While driving:</b> <kbd>A</kbd> and <kbd>D</kbd> choose the side at the next junction, up to 120 m ahead. The chosen side turns green and stays chosen until you change it.</li>
 </ul>
 </section>
 
-<section id="teclas">
-<h2>Teclas</h2>
+<section id="keys">
+<h2>Keys</h2>
 <div class="rolar"><table>
-<tr><th>Tecla</th><th>O que faz</th></tr>
-<tr><th colspan="2">A pé</th></tr>
-<tr><td><kbd>Ctrl+T</kbd></td><td>Liga ou desliga o modo trilho</td></tr>
-<tr><td><kbd>Ctrl+Enter</kbd></td><td>Monta o trecho verde e gasta um módulo</td></tr>
-<tr><td><kbd>Ctrl+Delete</kbd></td><td>Desmonta o trilho a até 3 m</td></tr>
-<tr><td><kbd>.</kbd> e <kbd>,</kbd></td><td>Sobe e desce a linha 5 cm, no modo trilho</td></tr>
-<tr><td><kbd>E</kbd></td><td>Faz as máquinas seguirem o trilho ou as estacas, no modo trilho</td></tr>
-<tr><td><kbd>Ctrl+Y</kbd></td><td>Anexa locomotiva ou vagão, ou monta o módulo ao lado</td></tr>
-<tr><td><kbd>T</kbd></td><td>Une ou separa dois vagões</td></tr>
-<tr><td><kbd>X</kbd> e <kbd>Z</kbd></td><td>Movem o pé de apoio do vagão</td></tr>
-<tr><th colspan="2">Na locomotiva</th></tr>
-<tr><td><kbd>W</kbd> e <kbd>S</kbd></td><td>Acelera; freia e dá ré</td></tr>
-<tr><td><kbd>Espaço</kbd></td><td>Prende ou solta o freio de mão</td></tr>
-<tr><td><kbd>A</kbd> e <kbd>D</kbd></td><td>Escolhem o lado do desvio</td></tr>
-<tr><td><kbd>T</kbd></td><td>Engata ou solta o vagão encostado</td></tr>
-<tr><td><kbd>B</kbd></td><td>Liga ou desliga a obra do construtor</td></tr>
+<tr><th>Key</th><th>What it does</th></tr>
+<tr><th colspan="2">On foot</th></tr>
+<tr><td><kbd>Ctrl+T</kbd></td><td>Turns track mode on or off</td></tr>
+<tr><td><kbd>Ctrl+Enter</kbd></td><td>Lays the green stretch and uses one module</td></tr>
+<tr><td><kbd>Ctrl+Delete</kbd></td><td>Removes track within 3 m</td></tr>
+<tr><td><kbd>.</kbd> and <kbd>,</kbd></td><td>Raise and lower the line by 5 cm, in track mode</td></tr>
+<tr><td><kbd>E</kbd></td><td>Makes machines follow the track or the stakes, in track mode</td></tr>
+<tr><td><kbd>Ctrl+Y</kbd></td><td>Puts a locomotive or wagon on the track, or lays the module beside you</td></tr>
+<tr><td><kbd>T</kbd></td><td>Joins or separates two wagons</td></tr>
+<tr><td><kbd>X</kbd> and <kbd>Z</kbd></td><td>Move the wagon's support leg</td></tr>
+<tr><th colspan="2">In the locomotive</th></tr>
+<tr><td><kbd>W</kbd> and <kbd>S</kbd></td><td>Accelerate; brake and reverse</td></tr>
+<tr><td><kbd>Space</kbd></td><td>Sets or releases the parking brake</td></tr>
+<tr><td><kbd>A</kbd> and <kbd>D</kbd></td><td>Choose the side at a switch</td></tr>
+<tr><td><kbd>T</kbd></td><td>Couples or uncouples the wagon touching the locomotive</td></tr>
+<tr><td><kbd>B</kbd></td><td>Turns track building on or off</td></tr>
 </table></div>
-<p>As teclas do mod podem ser trocadas em <code>mod_configs\trem_pe.ini</code>, na pasta do jogo.</p>
+<p>You can change the mod's keys in <code>mod_configs\trem_pe.ini</code>, in the game folder.</p>
 </section>
 
-<section id="problemas">
-<h2>Resolver problemas</h2>
+<section id="troubleshooting">
+<h2>Troubleshooting</h2>
+<p>In-game messages are in Portuguese for now, so they appear here as you will see them.</p>
 <div class="rolar"><table>
-<tr><th>O que acontece</th><th>O que fazer</th></tr>
-<tr><td>O modo trilho não abre</td><td>Aperte <kbd>Ctrl+T</kbd> a pé, fora das máquinas. Veja se o menu mostra “Mod Loader active” e se a build do jogo é a dos requisitos.</td></tr>
-<tr><td>A tecla <kbd>E</kbd> não faz nada</td><td>Ela só vale a pé, com o modo trilho ligado. Aperte <kbd>Ctrl+T</kbd> antes.</td></tr>
-<tr><td>“As vias da nuvem e deste PC eram diferentes”</td><td>O mod usou uma das versões e guardou a outra na pasta <code>mod_configs</code>.</td></tr>
-<tr><td>O módulo não aparece em Materiais</td><td>Veja se o mod foi aceito na página MODS e reabra o jogo. O botão de recarregar não basta.</td></tr>
-<tr><td>“Traga um Modulo de via 10 m para perto”</td><td>Leve um módulo até 15 m de você.</td></tr>
-<tr><td>“Nao reconheci as estacas do save”</td><td>Retire as estacas desse grupo e finque de novo.</td></tr>
-<tr><td>“Solte o vagao do trator antes de anexar”</td><td>Desengate o vagão do trator e aperte <kbd>Ctrl+Y</kbd> outra vez.</td></tr>
-<tr><td>O trem não sai do lugar</td><td>Solte o freio de mão com <kbd>Espaço</kbd>. Depois procure terra sobre o trilho ou um vagão solto no caminho. O aviso na tela diz o que prende.</td></tr>
-<tr><td>“Solo alto” ou “Buraco”</td><td>O construtor não corta nem aterra. Escave ou aterre a medida do aviso.</td></tr>
-<tr><td>“Falta cascalho” ou “Falta minerio de ferro”</td><td>Carregue mais nos vagões. O aviso diz quantas toneladas faltam.</td></tr>
+<tr><th>What happens</th><th>What to do</th></tr>
+<tr><td>Track mode does not open</td><td>Press <kbd>Ctrl+T</kbd> on foot, outside any machine. Check that the menu shows “Mod Loader active” and that your game build is the one in the requirements.</td></tr>
+<tr><td>The <kbd>E</kbd> key does nothing</td><td>It only works on foot, with track mode on. Press <kbd>Ctrl+T</kbd> first.</td></tr>
+<tr><td>“As vias da nuvem e deste PC eram diferentes”<br>(track in the cloud and on this PC differ)</td><td>The mod used one version and kept the other in the <code>mod_configs</code> folder.</td></tr>
+<tr><td>The module is not under Materials</td><td>Check that the MODS page accepted the mod, then restart the game. The reload button is not enough.</td></tr>
+<tr><td>“Traga um Modulo de via 10 m para perto”<br>(bring a track module closer)</td><td>Bring a module within 15 m of you.</td></tr>
+<tr><td>“Nao reconheci as estacas do save”<br>(stakes from the save not recognized)</td><td>Remove the stakes in that group and plant them again.</td></tr>
+<tr><td>“Solte o vagao do trator antes de anexar”<br>(unhitch the wagon first)</td><td>Unhitch the wagon from the tractor and press <kbd>Ctrl+Y</kbd> again.</td></tr>
+<tr><td>The train does not move</td><td>Release the parking brake with <kbd>Space</kbd>. Then look for dirt on the rail or a loose wagon in the way. The on-screen message says what is blocking it.</td></tr>
+<tr><td>“Solo alto” (ground too high) or “Buraco” (hole)</td><td>The builder does not dig or fill. Dig or fill by the amount in the message.</td></tr>
+<tr><td>“Falta cascalho” (not enough gravel) or “Falta minerio de ferro” (not enough iron ore)</td><td>Load more into the wagons. The message says how many tonnes are needed.</td></tr>
 </table></div>
-<p>Para relatar um defeito, envie a versão do DirtTrain, o que você estava fazendo e o arquivo <code>mods\modloader.log</code>, copiado antes de reabrir o jogo. Apague dele o que for pessoal, como o nome de usuário do Windows.</p>
+<p>To report a bug, send your DirtTrain version, what you were doing and the <code>mods\modloader.log</code> file, copied before you restart the game. Remove anything personal from it, such as your Windows user name.</p>
 </section>
 
-<section id="limites">
-<h2>Limites da beta</h2>
+<section id="limits">
+<h2>Beta limits</h2>
 <ul>
-<li>O trilho não tem colisão: pessoas e máquinas passam por ele.</li>
-<li>A via não acompanha o terreno se você escavar depois.</li>
-<li>O jogo aceita no máximo 20 veículos e reboques por mapa, e os carros do trem entram nessa conta.</li>
-<li>O trem não pode ser mais comprido que uma volta fechada da via.</li>
-<li>As vias ficam fora do save, na pasta <code>player\dirttrain</code> do seu perfil, para a nuvem da Steam levar. O envio pela nuvem ainda não foi confirmado: ao trocar de computador, leve também o arquivo <code>mod_configs\trem_pe_vias.txt</code>, da pasta do jogo.</li>
-<li>Os nomes e avisos dentro do jogo estão só em português.</li>
+<li>Track has no collision: people and machines pass through it.</li>
+<li>Track does not follow the terrain if you dig later.</li>
+<li>The game allows at most 20 vehicles and trailers per map, and the train's vehicles count toward that.</li>
+<li>The train cannot be longer than a closed loop of track.</li>
+<li>Track is stored outside the save, in the <code>player\dirttrain</code> folder of your profile, so Steam Cloud can carry it. Cloud sync has not been confirmed yet: when you change computers, also take <code>mod_configs\trem_pe_vias.txt</code> from the game folder.</li>
+<li>In-game names and messages are only in Portuguese.</li>
 </ul>
 </section>
 
-<section id="atualizar">
-<h2>Atualizar ou remover</h2>
-<p>Nos dois casos, feche o jogo e copie antes os saves de <code>%APPDATA%\Dirt Town</code> e a pasta <code>mod_configs</code>, que guarda suas teclas e uma cópia das vias.</p>
-<p><b>Para atualizar,</b> instale a versão nova pelo Vortex ou extraia o .zip novo na pasta do jogo, por cima do anterior.</p>
-<p><b>Para remover,</b> desative o DirtTrain no Vortex. À mão, tire as pastas <code>trem_pe</code> e <code>dirttrain_trem</code> da pasta <code>mods</code> do jogo e abra o jogo uma vez com o loader, para ele retirar a cópia do seu perfil. A locomotiva, os vagões e a carga dependem do mod: use a cópia do save se quiser voltar atrás.</p>
+<section id="update">
+<h2>Update or remove</h2>
+<p>Either way, close the game and first back up your saves from <code>%APPDATA%\Dirt Town</code> and the <code>mod_configs</code> folder, which holds your keys and a copy of your track.</p>
+<p><b>To update,</b> install the new version with Vortex, or extract the new .zip into the game folder, over the old one.</p>
+<p><b>To remove,</b> disable DirtTrain in Vortex. By hand, take the <code>trem_pe</code> and <code>dirttrain_trem</code> folders out of the game's <code>mods</code> folder and start the game once with the loader, so it can remove the copy from your profile. The locomotive, the wagons and their load depend on the mod: use your save backup if you want to go back.</p>
 </section>
 
-<section id="versoes">
-<h2>Versões e créditos</h2>
-<h3>b1.1 <small>26/12/2026</small></h3><ul><li>Um .zip só para o Vortex e para a instalação à mão.</li><li>Corrigido: o Vortex colocava a locomotiva e os vagões na pasta errada.</li><li>As vias são gravadas no perfil do jogo, para a nuvem da Steam levar.</li><li>As marcas do greide acompanham a curva do trilho.</li></ul>
-<h3>b1.0 <small>26/12/2026</small></h3><ul><li>Primeira versão beta pública.</li><li>Via montada a pé, sobre as estacas do jogo, com curva, rampa e desvio.</li><li>Locomotiva, vagão de descarga e vagão construtor.</li><li>A obra do construtor gasta cascalho conforme a área aberta para o leito.</li></ul>
-<h3>Créditos</h3>
+<section id="versions">
+<h2>Versions and credits</h2>
+<h3>b1.1 <small>December 26, 2026</small></h3><ul><li>One .zip for both Vortex and manual install.</li><li>Fixed: Vortex put the locomotive and wagons in the wrong folder.</li><li>Track is saved in the game profile, so Steam Cloud can carry it.</li><li>The grade markings follow the curve of the track.</li></ul>
+<h3>b1.0 <small>December 26, 2026</small></h3><ul><li>First public beta.</li><li>Track laid on foot over the game's own stakes, with curves, slopes and switches.</li><li>Locomotive, unloading wagon and track builder wagon.</li><li>The builder uses gravel according to the area opened for the bed.</li></ul>
+<h3>Credits</h3>
 <ul>
-<li>DirtTrain: Xande. A maior parte do código e dos modelos 3D foi feita com o Claude (Anthropic), com direção e testes do autor.</li>
-<li><a href="https://github.com/veilednet/DirtTownModLoader">Dirt Town Mod Loader</a>: veilednet, licença MIT.</li>
-<li>Sons do Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:DMF31SBI_DD13551_katakami_railway.ogg">motor</a> e <a href="https://commons.wikimedia.org/wiki/File:Rail_Joint_sound_OER_HiSE.ogg">rodas</a> em domínio público, <a href="https://commons.wikimedia.org/wiki/File:Leslie_S-3L.ogg">buzina</a> em CC0.</li>
+<li>DirtTrain: Xande. Most of the code and 3D models were made with Claude (Anthropic), directed and tested by the author.</li>
+<li><a href="https://github.com/veilednet/DirtTownModLoader">Dirt Town Mod Loader</a>: veilednet, MIT license.</li>
+<li>Sounds from Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:DMF31SBI_DD13551_katakami_railway.ogg">engine</a> and <a href="https://commons.wikimedia.org/wiki/File:Rail_Joint_sound_OER_HiSE.ogg">wheels</a> in the public domain, <a href="https://commons.wikimedia.org/wiki/File:Leslie_S-3L.ogg">horn</a> under CC0.</li>
 </ul>
 </section>
 </main>
 </div>
-<footer><div class="largo">Mod feito por fã, sem ligação com o estúdio do Dirt Town. <a href="../index.html">Outros mods do Xande</a></div></footer>
+<footer><div class="largo">Fan-made mod, not affiliated with the Dirt Town studio. <a href="../index.html">More mods by Xande</a></div></footer>
 <script>
 {
   const links = [...document.querySelectorAll(".linha a")], parts = links.map((a) => document.querySelector(a.hash));

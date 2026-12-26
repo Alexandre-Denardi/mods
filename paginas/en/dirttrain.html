@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{nome}} {{versao}}: guide</title>
+<meta name="description" content="{{resumo}}">
+{{cabeca}}
+</head>
+<body>
+<header class="ceu">
+  <div class="largo">
+    <div class="topo"><nav><a href="../index.html">{{autor}}'s mods</a></nav>{{seletor}}</div>
+    <h1>{{nome}}</h1>
+    <p class="abre">{{resumo}}</p>
+    <p class="acoes">{{baixar}} <span>Version {{versao}} (beta), {{data}}</span></p>
+  </div>
+  <img class="trem" src="{{raiz}}img/trem.png" width="2400" height="310" alt="Track builder wagon, locomotive and two unloading wagons on the rails">
+</header>
+<div class="largo corpo">
+<nav class="linha" aria-label="Guide sections"><ol>
+<li><a href="#requirements">Requirements</a></li>
+<li><a href="#install">Install</a></li>
+<li><a href="#first-track">Lay your first track</a></li>
+<li><a href="#colors">Track colors and limits</a></li>
+<li><a href="#driving">Drive the train</a></li>
+<li><a href="#rolling-stock">Locomotive and wagons</a></li>
+<li><a href="#builder">Build with the train</a></li>
+<li><a href="#switches">Make switches</a></li>
+<li><a href="#keys">Keys</a></li>
+<li><a href="#troubleshooting">Troubleshooting</a></li>
+<li><a href="#limits">Beta limits</a></li>
+<li><a href="#update">Update or remove</a></li>
+<li><a href="#versions">Versions and credits</a></li>
+</ol></nav>
+<main class="guia">
+
+<section id="requirements">
+<h2>Requirements</h2>
+<ul>
+<li>Dirt Town on Steam, for Windows, build <b>27535554</b> (identified as <code>8bc760ee0dcf</code>). The mod depends on that build: after a game update, wait for a new version of {{nome}}.</li>
+<li><a href="https://www.nexusmods.com/dirttown/mods/87">Dirt Town Mod Loader</a> 4.1.1 or newer, by veilednet. It is not included with {{nome}}.</li>
+<li>Single-player. Multiplayer has not been tested.</li>
+</ul>
+</section>
+
+<section id="install">
+<h2>Install</h2>
+<p class="aviso"><b>Back up your saves first.</b> They are in <code>%APPDATA%\Dirt Town</code>. This is a beta: try it on a new map before using it on one you care about.</p>
+<p>Close the game and choose one of the two ways. The file is the same.</p>
+<h3>With Vortex</h3>
+<ol class="passos">
+<li><b>Set up Vortex.</b> Install the Dirt Town extension it offers, then restart Vortex.</li>
+<li><b>Install the mod loader from the notice.</b> When Vortex says that DirtTownModLoader is missing, choose to install it. Do not get the loader from its Nexus page through Vortex: the main file is missing that way.</li>
+<li><b>Install {{nome}}.</b> On the <a href="https://www.nexusmods.com/dirttown/mods/756">{{nome}} page on Nexus</a>, open the Files tab and click Mod manager download. Then enable the mod in Vortex.</li>
+</ol>
+<h3>By hand</h3>
+<ol class="passos">
+<li><b>Open the game folder.</b> In Steam, right-click Dirt Town and choose Manage, Browse local files.</li>
+<li><b>Install the mod loader.</b> Put its <code>version.dll</code> beside <code>dirttown.exe</code>.</li>
+<li><b>Extract the {{nome}} .zip</b> into that same folder, the one with <code>dirttown.exe</code>.</li>
+</ol>
+<h3>Check before you play</h3>
+<p>Start the game and stop at the menu. It should show “Mod Loader active”, and the MODS page should accept {{nome}}. The loader copies the train and wagons to your profile.</p>
+<p><b>If you installed b1.0 by hand,</b> first delete the old <code>trem_via</code> folder from <code>%APPDATA%\Dirt Town\(your profile number)\mods</code>.</p>
+<p class="aviso"><b>If the game refuses the mod, do not open the map.</b> A map saved without the mod loaded can lose the load in the wagons.</p>
+</section>
+
+<section id="first-track">
+<h2>Lay your first track</h2>
+<p>You lay track on foot, over the game's own grade stakes.</p>
+<ol class="passos">
+<li><b>Mark the line.</b> Take the stakes with <kbd>5</kbd> and plant at least two. The track runs through them in a smooth curve.</li>
+<li><b>Turn on track mode.</b> Press <kbd>Ctrl+T</kbd> on foot. A preview of the track appears on the ground, with its length, curve and slope. Track mode turns off when you close the game.</li>
+<li><b>Prepare the ground.</b> Level it and add gravel until the preview is no longer red. With <kbd>E</kbd>, in track mode, your machines' grade follows the curve and height of the track instead of the straight line between stakes.</li>
+<li><b>Adjust the height if you need to.</b> <kbd>.</kbd> raises and <kbd>,</kbd> lowers the line by 5 cm per press.</li>
+<li><b>Buy track modules.</b> The 10 m track module (“Modulo de via 10 m”) is under Materials in the shop, for $700. Drag it with the chain until it is within 15 m of you.</li>
+<li><b>Lay the track.</b> <kbd>Ctrl+Enter</kbd> uses one module and lays the green stretch, 10.8 m long. The module adds any gravel missing up to the height of the line.</li>
+<li><b>Put the train on.</b> Bring the locomotive within 5 m of the track, unhitch it and press <kbd>Ctrl+Y</kbd> beside it. Do the same with each wagon.</li>
+</ol>
+<p>To fix a stretch, <kbd>Ctrl+Delete</kbd> removes the track within 3 m of you. You do not get the module back.</p>
+<p>You can also do without stakes: press <kbd>Ctrl+Y</kbd> beside a module and it is laid at the nearest end of track, up to 15 m away, or right where it is.</p>
+</section>
+
+<section id="colors">
+<h2>Track colors and limits</h2>
+<ul class="cores">
+<li style="--c:var(--azul)"><b>Blue</b>Can be laid.</li>
+<li style="--c:var(--verde)"><b>Green</b>The next stretch to be laid.</li>
+<li style="--c:var(--vermelho)"><b>Red</b>The ground or the line does not fit.</li>
+<li style="--c:var(--laranja)"><b>Orange</b>The problem nearest to you.</li>
+</ul>
+<div class="rolar"><table>
+<tr><th>What is checked</th><th>Limit</th></tr>
+<tr><td>Curve radius</td><td>15 m or more</td></tr>
+<tr><td>Slope</td><td>up to 35%</td></tr>
+<tr><td>Gravel</td><td>5 cm or more, with up to 10 cm of dirt on top</td></tr>
+<tr><td>Step in the ground</td><td>up to 15 cm</td></tr>
+<tr><td>Ground above or below the line</td><td>up to 20 cm</td></tr>
+<tr><td>Single rut or bump</td><td>up to 30 cm</td></tr>
+</table></div>
+<p>A line that starts within 4 m of a loose end joins it, in the same direction.</p>
+</section>
+
+<section id="driving">
+<h2>Drive the train</h2>
+<p>Get into the locomotive. <kbd>W</kbd> accelerates, <kbd>S</kbd> brakes and then reverses. <kbd>Space</kbd> sets the parking brake with one press and releases it with another. Speed (m/s) and load (t) appear on the game's panel.</p>
+<ul>
+<li>Top speed is 65 km/h. At that speed the train needs about 65 m to stop.</li>
+<li>It brakes on its own before the end of the track, but not before curves. Take tight curves slowly so you do not lose your load.</li>
+<li>Dirt above the rail slows the train and can stop it. So does track with no support underneath.</li>
+<li>A hard collision cuts the engine. Release the throttle to get it back.</li>
+<li>In the locomotive, <kbd>T</kbd> couples or uncouples the wagon touching it. On foot, <kbd>T</kbd> joins or separates two nearby wagons.</li>
+</ul>
+</section>
+
+<section id="rolling-stock">
+<h2>Locomotive and wagons</h2>
+<p>Everything is sold in the game's shop, under its Portuguese name for now. Once on the rails, a vehicle does not leave them.</p>
+<div class="frota">
+<div><img src="{{raiz}}img/locomotiva.png" alt="Red diesel locomotive"><h3>Locomotive</h3><p>In the shop: “Locomotiva”</p><p>$50,000, 20 t</p><p>Pulls up to 10 wagons. The coupling is at the rear.</p></div>
+<div><img src="{{raiz}}img/descarga.png" alt="Orange wagon with a side belt"><h3>Unloading wagon</h3><p>In the shop: “Vagao de descarga”</p><p>$25,000, 9 t empty, 17.7 m³</p><p>Carries ore or gravel. A belt underneath throws the load beside the track. Turn it on from the wagon's panel, on foot.</p></div>
+<div><img src="{{raiz}}img/construtor.png" alt="Yellow track builder wagon with a gantry and blade"><h3>Track builder wagon</h3><p>In the shop: “Vagao construtor de via”</p><p>$30,000, 14 t</p><p>Goes ahead of the locomotive and extends the track.</p></div>
+<div><img src="{{raiz}}img/modulo.png" alt="Section of track with sleepers"><h3>10 m track module</h3><p>In the shop: “Modulo de via 10 m”</p><p>$700, 1.4 t</p><p>Rails and sleepers for 10.8 m of track.</p></div>
+</div>
+</section>
+
+<section id="builder">
+<h2>Build with the train</h2>
+<p>The builder wagon does not need modules. It uses the gravel and iron ore (ironstone) carried in the wagons.</p>
+<ol class="passos">
+<li><b>Prepare the bed.</b> Dig and level the ground 15 cm below the track line. The builder accepts 5 to 35 cm.</li>
+<li><b>Put the train together.</b> The builder goes ahead of the locomotive, and the wagons with gravel and ore go behind.</li>
+<li><b>Start building.</b> Stop at the end of the track and press <kbd>B</kbd> in the locomotive.</li>
+<li><b>Push forward.</b> The track grows 2.4 m at a time, following the stakes. Without stakes it goes straight. <kbd>B</kbd> turns it off.</li>
+</ol>
+<p>Each meter uses 240 kg of iron ore. The gravel used is a percentage of the volume of the area opened for the bed. Where there is already gravel at the right height, the builder uses none.</p>
+</section>
+
+<section id="switches">
+<h2>Make switches</h2>
+<ul>
+<li><b>With stakes:</b> start or end the line within 2.5 m of the middle of a track. The new track curves out of it. A line can also come back to itself and form a loop.</li>
+<li><b>With the builder:</b> while building, near a switch marked with stakes, press <kbd>A</kbd> or <kbd>D</kbd> to lay its entry.</li>
+<li><b>While driving:</b> <kbd>A</kbd> and <kbd>D</kbd> choose the side at the next junction, up to 120 m ahead. The chosen side turns green and stays chosen until you change it.</li>
+</ul>
+</section>
+
+<section id="keys">
+<h2>Keys</h2>
+<div class="rolar"><table>
+<tr><th>Key</th><th>What it does</th></tr>
+<tr><th colspan="2">On foot</th></tr>
+<tr><td><kbd>Ctrl+T</kbd></td><td>Turns track mode on or off</td></tr>
+<tr><td><kbd>Ctrl+Enter</kbd></td><td>Lays the green stretch and uses one module</td></tr>
+<tr><td><kbd>Ctrl+Delete</kbd></td><td>Removes track within 3 m</td></tr>
+<tr><td><kbd>.</kbd> and <kbd>,</kbd></td><td>Raise and lower the line by 5 cm, in track mode</td></tr>
+<tr><td><kbd>E</kbd></td><td>Makes machines follow the track or the stakes, in track mode</td></tr>
+<tr><td><kbd>Ctrl+Y</kbd></td><td>Puts a locomotive or wagon on the track, or lays the module beside you</td></tr>
+<tr><td><kbd>T</kbd></td><td>Joins or separates two wagons</td></tr>
+<tr><td><kbd>X</kbd> and <kbd>Z</kbd></td><td>Move the wagon's support leg</td></tr>
+<tr><th colspan="2">In the locomotive</th></tr>
+<tr><td><kbd>W</kbd> and <kbd>S</kbd></td><td>Accelerate; brake and reverse</td></tr>
+<tr><td><kbd>Space</kbd></td><td>Sets or releases the parking brake</td></tr>
+<tr><td><kbd>A</kbd> and <kbd>D</kbd></td><td>Choose the side at a switch</td></tr>
+<tr><td><kbd>T</kbd></td><td>Couples or uncouples the wagon touching the locomotive</td></tr>
+<tr><td><kbd>B</kbd></td><td>Turns track building on or off</td></tr>
+</table></div>
+<p>You can change the mod's keys in <code>mod_configs\trem_pe.ini</code>, in the game folder.</p>
+</section>
+
+<section id="troubleshooting">
+<h2>Troubleshooting</h2>
+<p>In-game messages are in Portuguese for now, so they appear here as you will see them.</p>
+<div class="rolar"><table>
+<tr><th>What happens</th><th>What to do</th></tr>
+<tr><td>Track mode does not open</td><td>Press <kbd>Ctrl+T</kbd> on foot, outside any machine. Check that the menu shows “Mod Loader active” and that your game build is the one in the requirements.</td></tr>
+<tr><td>The <kbd>E</kbd> key does nothing</td><td>It only works on foot, with track mode on. Press <kbd>Ctrl+T</kbd> first.</td></tr>
+<tr><td>“As vias da nuvem e deste PC eram diferentes”<br>(track in the cloud and on this PC differ)</td><td>The mod used one version and kept the other in the <code>mod_configs</code> folder.</td></tr>
+<tr><td>The module is not under Materials</td><td>Check that the MODS page accepted the mod, then restart the game. The reload button is not enough.</td></tr>
+<tr><td>“Traga um Modulo de via 10 m para perto”<br>(bring a track module closer)</td><td>Bring a module within 15 m of you.</td></tr>
+<tr><td>“Nao reconheci as estacas do save”<br>(stakes from the save not recognized)</td><td>Remove the stakes in that group and plant them again.</td></tr>
+<tr><td>“Solte o vagao do trator antes de anexar”<br>(unhitch the wagon first)</td><td>Unhitch the wagon from the tractor and press <kbd>Ctrl+Y</kbd> again.</td></tr>
+<tr><td>The train does not move</td><td>Release the parking brake with <kbd>Space</kbd>. Then look for dirt on the rail or a loose wagon in the way. The on-screen message says what is blocking it.</td></tr>
+<tr><td>“Solo alto” (ground too high) or “Buraco” (hole)</td><td>The builder does not dig or fill. Dig or fill by the amount in the message.</td></tr>
+<tr><td>“Falta cascalho” (not enough gravel) or “Falta minerio de ferro” (not enough iron ore)</td><td>Load more into the wagons. The message says how many tonnes are needed.</td></tr>
+</table></div>
+<p>To report a bug, send your {{nome}} version, what you were doing and the <code>mods\modloader.log</code> file, copied before you restart the game. Remove anything personal from it, such as your Windows user name.</p>
+</section>
+
+<section id="limits">
+<h2>Beta limits</h2>
+<ul>
+<li>Track has no collision: people and machines pass through it.</li>
+<li>Track does not follow the terrain if you dig later.</li>
+<li>The game allows at most 20 vehicles and trailers per map, and the train's vehicles count toward that.</li>
+<li>The train cannot be longer than a closed loop of track.</li>
+<li>Track is stored outside the save, in the <code>player\dirttrain</code> folder of your profile, so Steam Cloud can carry it. Cloud sync has not been confirmed yet: when you change computers, also take <code>mod_configs\trem_pe_vias.txt</code> from the game folder.</li>
+<li>In-game names and messages are only in Portuguese.</li>
+</ul>
+</section>
+
+<section id="update">
+<h2>Update or remove</h2>
+<p>Either way, close the game and first back up your saves from <code>%APPDATA%\Dirt Town</code> and the <code>mod_configs</code> folder, which holds your keys and a copy of your track.</p>
+<p><b>To update,</b> install the new version with Vortex, or extract the new .zip into the game folder, over the old one.</p>
+<p><b>To remove,</b> disable {{nome}} in Vortex. By hand, take the <code>trem_pe</code> and <code>dirttrain_trem</code> folders out of the game's <code>mods</code> folder and start the game once with the loader, so it can remove the copy from your profile. The locomotive, the wagons and their load depend on the mod: use your save backup if you want to go back.</p>
+</section>
+
+<section id="versions">
+<h2>Versions and credits</h2>
+{{historico}}
+<h3>Credits</h3>
+<ul>
+<li>{{nome}}: {{autor}}. Most of the code and 3D models were made with Claude (Anthropic), directed and tested by the author.</li>
+<li><a href="https://github.com/veilednet/DirtTownModLoader">Dirt Town Mod Loader</a>: veilednet, MIT license.</li>
+<li>Sounds from Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:DMF31SBI_DD13551_katakami_railway.ogg">engine</a> and <a href="https://commons.wikimedia.org/wiki/File:Rail_Joint_sound_OER_HiSE.ogg">wheels</a> in the public domain, <a href="https://commons.wikimedia.org/wiki/File:Leslie_S-3L.ogg">horn</a> under CC0.</li>
+</ul>
+</section>
+</main>
+</div>
+<footer><div class="largo">Fan-made mod, not affiliated with the Dirt Town studio. <a href="../index.html">More mods by {{autor}}</a></div></footer>
+<script>
+{
+  const links = [...document.querySelectorAll(".linha a")], parts = links.map((a) => document.querySelector(a.hash));
+  const mark = () => {
+    let now = parts.findLastIndex((p) => p.getBoundingClientRect().top < innerHeight * 0.3);
+    if (scrollY > 0 && scrollY + innerHeight >= document.documentElement.scrollHeight - 4) now = parts.length - 1;
+    links.forEach((a, i) => i === now ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
+  };
+  addEventListener("scroll", mark, { passive: true }); mark();
+}
+</script>
+</body>
+</html>

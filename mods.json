@@ -1,5 +1,6 @@
 {
   "autor": "Xande",
+  "site": "https://mods.skydev.app",
   "mods": [
     {
       "id": "dirttrain",
@@ -7,28 +8,47 @@
       "jogo": "Dirt Town",
       "versao": "b1.1",
       "data": "2026-12-26",
-      "resumo": "Ferrovia de verdade no Dirt Town: marque a linha com estacas, monte os trilhos e leve minério de trem.",
+      "resumo": {
+        "en": "A real railway in Dirt Town: mark the line with stakes, lay the track and haul your ore by train.",
+        "pt": "Ferrovia de verdade no Dirt Town: marque a linha com estacas, monte os trilhos e leve minério de trem."
+      },
       "download": "https://www.nexusmods.com/dirttown/mods/756",
       "historico": [
         {
           "versao": "b1.1",
           "data": "2026-12-26",
-          "itens": [
-            "Um .zip só para o Vortex e para a instalação à mão.",
-            "Corrigido: o Vortex colocava a locomotiva e os vagões na pasta errada.",
-            "As vias são gravadas no perfil do jogo, para a nuvem da Steam levar.",
-            "As marcas do greide acompanham a curva do trilho."
-          ]
+          "itens": {
+            "en": [
+              "One .zip for both Vortex and manual install.",
+              "Fixed: Vortex put the locomotive and wagons in the wrong folder.",
+              "Track is saved in the game profile, so Steam Cloud can carry it.",
+              "The grade markings follow the curve of the track."
+            ],
+            "pt": [
+              "Um .zip só para o Vortex e para a instalação à mão.",
+              "Corrigido: o Vortex colocava a locomotiva e os vagões na pasta errada.",
+              "As vias são gravadas no perfil do jogo, para a nuvem da Steam levar.",
+              "As marcas do greide acompanham a curva do trilho."
+            ]
+          }
         },
         {
           "versao": "b1.0",
           "data": "2026-12-26",
-          "itens": [
-            "Primeira versão beta pública.",
-            "Via montada a pé, sobre as estacas do jogo, com curva, rampa e desvio.",
-            "Locomotiva, vagão de descarga e vagão construtor.",
-            "A obra do construtor gasta cascalho conforme a área aberta para o leito."
-          ]
+          "itens": {
+            "en": [
+              "First public beta.",
+              "Track laid on foot over the game's own stakes, with curves, slopes and switches.",
+              "Locomotive, unloading wagon and track builder wagon.",
+              "The builder uses gravel according to the area opened for the bed."
+            ],
+            "pt": [
+              "Primeira versão beta pública.",
+              "Via montada a pé, sobre as estacas do jogo, com curva, rampa e desvio.",
+              "Locomotiva, vagão de descarga e vagão construtor.",
+              "A obra do construtor gasta cascalho conforme a área aberta para o leito."
+            ]
+          }
         }
       ]
     }
