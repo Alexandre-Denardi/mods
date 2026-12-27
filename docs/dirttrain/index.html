@@ -21,7 +21,7 @@
     <div class="topo"><nav><a href="../index.html">Xande's mods</a></nav><div class="idiomas" role="group" aria-label="Language"><a href="../dirttrain/index.html" lang="en" hreflang="en" data-escolhe="en" aria-current="true">English</a><a href="../pt/dirttrain/index.html" lang="pt-BR" hreflang="pt-BR" data-escolhe="pt">Português</a></div></div>
     <h1>DirtTrain</h1>
     <p class="abre">A real railway in Dirt Town: mark the line with stakes, lay the track and haul your ore by train.</p>
-    <p class="acoes"><a class="botao" href="https://www.nexusmods.com/dirttown/mods/756">Download on Nexus Mods</a> <span>Version b1.1 (beta), December 26, 2026</span></p>
+    <p class="acoes"><a class="botao" href="https://www.nexusmods.com/dirttown/mods/756">Download on Nexus Mods</a> <a class="ir" href="#install">How to install</a> <span>Version b1.1 (beta), December 26, 2026</span></p>
   </div>
   <img class="trem" src="../img/trem.png" width="2400" height="310" alt="Track builder wagon, locomotive and two unloading wagons on the rails">
 </header>
@@ -54,24 +54,37 @@
 
 <section id="install">
 <h2>Install</h2>
+<p><b>You need two downloads:</b> the Dirt Town Mod Loader and DirtTrain. The train does not appear without the loader.</p>
 <p class="aviso"><b>Back up your saves first.</b> They are in <code>%APPDATA%\Dirt Town</code>. This is a beta: try it on a new map before using it on one you care about.</p>
-<p>Close the game and choose one of the two ways. The file is the same.</p>
+<h3>By hand</h3>
+<ol class="passos">
+<li><b>Close the game and open its folder.</b> In Steam, right-click Dirt Town and choose Manage, Browse local files. It is the folder with <code>dirttown.exe</code>.</li>
+<li><b>Install the mod loader.</b> On the <a href="https://www.nexusmods.com/dirttown/mods/87?tab=files">Dirt Town Mod Loader page</a>, click Manual download under Main files. Open the .zip and put <code>version.dll</code> beside <code>dirttown.exe</code>.</li>
+<li><b>Install DirtTrain.</b> On the <a href="https://www.nexusmods.com/dirttown/mods/756?tab=files">DirtTrain page</a>, click Manual download. Open the .zip and drag the <code>mods</code> folder inside it into the game folder. If Windows asks to merge folders, accept.</li>
+</ol>
+<p>The game folder should look like this:</p>
+<pre class="pasta">Dirt Town
+├─ dirttown.exe
+├─ version.dll          <i>from the mod loader</i>
+└─ mods
+   ├─ trem_pe           <i>from DirtTrain</i>
+   └─ dirttrain_trem    <i>from DirtTrain</i></pre>
 <h3>With Vortex</h3>
 <ol class="passos">
 <li><b>Set up Vortex.</b> Install the Dirt Town extension it offers, then restart Vortex.</li>
 <li><b>Install the mod loader from the notice.</b> When Vortex says that DirtTownModLoader is missing, choose to install it. Do not get the loader from its Nexus page through Vortex: the main file is missing that way.</li>
-<li><b>Install DirtTrain.</b> On the <a href="https://www.nexusmods.com/dirttown/mods/756">DirtTrain page on Nexus</a>, open the Files tab and click Mod manager download. Then enable the mod in Vortex.</li>
-</ol>
-<h3>By hand</h3>
-<ol class="passos">
-<li><b>Open the game folder.</b> In Steam, right-click Dirt Town and choose Manage, Browse local files.</li>
-<li><b>Install the mod loader.</b> Put its <code>version.dll</code> beside <code>dirttown.exe</code>.</li>
-<li><b>Extract the DirtTrain .zip</b> into that same folder, the one with <code>dirttown.exe</code>.</li>
+<li><b>Install DirtTrain.</b> On the <a href="https://www.nexusmods.com/dirttown/mods/756?tab=files">DirtTrain page</a>, click Mod manager download. Then enable the mod in Vortex.</li>
 </ol>
 <h3>Check before you play</h3>
-<p>Start the game and stop at the menu. It should show “Mod Loader active”, and the MODS page should accept DirtTrain. The loader copies the train and wagons to your profile.</p>
-<p><b>If you installed b1.0 by hand,</b> first delete the old <code>trem_via</code> folder from <code>%APPDATA%\Dirt Town\(your profile number)\mods</code>.</p>
+<p>Start the game and stop at the menu. “Mod Loader active” should appear at the bottom, with at least 2 mods installed: DirtTrain counts as two. The MODS page should accept DirtTrain. On a map, the locomotive is in the shop as “Locomotiva”.</p>
 <p class="aviso"><b>If the game refuses the mod, do not open the map.</b> A map saved without the mod loaded can lose the load in the wagons.</p>
+<h3>If it does not show up</h3>
+<ul>
+<li><b>No “Mod Loader active” in the menu:</b> <code>version.dll</code> is missing or is not beside <code>dirttown.exe</code>.</li>
+<li><b>The loader is active, but there is no train:</b> look for a folder too many, such as <code>mods\mods</code> or <code>DirtTrain_b1.1\mods</code>. Move <code>trem_pe</code> and <code>dirttrain_trem</code> straight into the game's <code>mods</code> folder. Both are needed.</li>
+<li><b>The game is on a test branch:</b> DirtTrain works on the public version, not on staging. In Steam, open the game's Properties, Betas, and choose None.</li>
+<li><b>You installed b1.0 by hand:</b> close the game and delete the old <code>trem_via</code> folder from <code>%APPDATA%\Dirt Town\(your profile number)\mods</code>.</li>
+</ul>
 </section>
 
 <section id="first-track">

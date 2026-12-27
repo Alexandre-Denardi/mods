@@ -13,7 +13,7 @@
     <div class="topo"><nav><a href="../index.html">Mods do {{autor}}</a></nav>{{seletor}}</div>
     <h1>{{nome}}</h1>
     <p class="abre">{{resumo}}</p>
-    <p class="acoes">{{baixar}} <span>Versão {{versao}} (beta), {{data}}</span></p>
+    <p class="acoes">{{baixar}} <a class="ir" href="#install">Como instalar</a> <span>Versão {{versao}} (beta), {{data}}</span></p>
   </div>
   <img class="trem" src="{{raiz}}img/trem.png" width="2400" height="310" alt="Vagão construtor, locomotiva e dois vagões de descarga sobre os trilhos">
 </header>
@@ -46,24 +46,37 @@
 
 <section id="install">
 <h2>Instalar</h2>
+<p><b>São dois downloads:</b> o Dirt Town Mod Loader e o {{nome}}. Sem o loader, o trem não aparece.</p>
 <p class="aviso"><b>Copie seus saves antes.</b> Eles ficam em <code>%APPDATA%\Dirt Town</code>. Esta é uma versão beta: experimente primeiro em um mapa novo.</p>
-<p>Feche o jogo e escolha um dos dois caminhos. O arquivo é o mesmo.</p>
+<h3>À mão</h3>
+<ol class="passos">
+<li><b>Feche o jogo e abra a pasta dele.</b> Na Steam, clique com o botão direito no Dirt Town e escolha Gerenciar, Explorar arquivos locais. É a pasta que tem o <code>dirttown.exe</code>.</li>
+<li><b>Instale o mod loader.</b> Na <a href="https://www.nexusmods.com/dirttown/mods/87?tab=files">página do Dirt Town Mod Loader</a>, clique em Manual download, em Main files. Abra o .zip e coloque o <code>version.dll</code> ao lado do <code>dirttown.exe</code>.</li>
+<li><b>Instale o {{nome}}.</b> Na <a href="https://www.nexusmods.com/dirttown/mods/756?tab=files">página do {{nome}}</a>, clique em Manual download. Abra o .zip e arraste a pasta <code>mods</code> que está dentro dele para a pasta do jogo. Se o Windows perguntar se quer mesclar as pastas, aceite.</li>
+</ol>
+<p>A pasta do jogo deve ficar assim:</p>
+<pre class="pasta">Dirt Town
+├─ dirttown.exe
+├─ version.dll          <i>do mod loader</i>
+└─ mods
+   ├─ trem_pe           <i>do DirtTrain</i>
+   └─ dirttrain_trem    <i>do DirtTrain</i></pre>
 <h3>Pelo Vortex</h3>
 <ol class="passos">
 <li><b>Prepare o Vortex.</b> Instale a extensão do Dirt Town que ele oferece e reinicie o Vortex.</li>
 <li><b>Instale o mod loader pelo aviso.</b> Quando o Vortex avisar que falta o DirtTownModLoader, escolha instalar. Não baixe o loader pela página dele no Nexus com o Vortex: por ali falta o arquivo principal.</li>
-<li><b>Instale o {{nome}}.</b> Na <a href="https://www.nexusmods.com/dirttown/mods/756">página do {{nome}} no Nexus</a>, abra a aba Files e clique em Mod manager download. Depois, ative o mod no Vortex.</li>
-</ol>
-<h3>À mão</h3>
-<ol class="passos">
-<li><b>Abra a pasta do jogo.</b> Na Steam, clique com o botão direito no Dirt Town e escolha Gerenciar, Explorar arquivos locais.</li>
-<li><b>Instale o mod loader.</b> Coloque o <code>version.dll</code> dele ao lado do <code>dirttown.exe</code>.</li>
-<li><b>Extraia o .zip do {{nome}}</b> nessa mesma pasta, a do <code>dirttown.exe</code>.</li>
+<li><b>Instale o {{nome}}.</b> Na <a href="https://www.nexusmods.com/dirttown/mods/756?tab=files">página do {{nome}}</a>, clique em Mod manager download. Depois, ative o mod no Vortex.</li>
 </ol>
 <h3>Confira antes de jogar</h3>
-<p>Abra o jogo só até o menu. Ele deve mostrar “Mod Loader active”, e a página MODS deve aceitar o {{nome}}. O loader copia o trem e os vagões para o seu perfil.</p>
-<p><b>Se você instalou a b1.0 à mão,</b> apague antes a pasta <code>trem_via</code> antiga de <code>%APPDATA%\Dirt Town\(número do seu perfil)\mods</code>.</p>
+<p>Abra o jogo só até o menu. No rodapé deve aparecer “Mod Loader active”, com pelo menos 2 mods instalados: o {{nome}} conta como dois. A página MODS deve aceitar o {{nome}}. No mapa, a locomotiva está na loja como “Locomotiva”.</p>
 <p class="aviso"><b>Se o jogo recusar o mod, não abra o mapa.</b> Um mapa salvo sem o mod carregado pode perder a carga dos vagões.</p>
+<h3>Se ele não aparecer</h3>
+<ul>
+<li><b>O menu não mostra “Mod Loader active”:</b> o <code>version.dll</code> falta ou não está ao lado do <code>dirttown.exe</code>.</li>
+<li><b>O loader está ativo, mas não há trem:</b> procure uma pasta a mais, como <code>mods\mods</code> ou <code>{{nome}}_{{versao}}\mods</code>. Mova <code>trem_pe</code> e <code>dirttrain_trem</code> direto para a pasta <code>mods</code> do jogo. As duas são necessárias.</li>
+<li><b>O jogo está em uma versão de teste:</b> o {{nome}} funciona na versão pública, não na staging. Na Steam, abra Propriedades, Betas e escolha Nenhum.</li>
+<li><b>Você instalou a b1.0 à mão:</b> feche o jogo e apague a pasta <code>trem_via</code> antiga de <code>%APPDATA%\Dirt Town\(número do seu perfil)\mods</code>.</li>
+</ul>
 </section>
 
 <section id="first-track">
