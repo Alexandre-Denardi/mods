@@ -6,14 +6,30 @@
       "id": "dirttrain",
       "nome": "DirtTrain",
       "jogo": "Dirt Town",
-      "versao": "b1.1",
-      "data": "2026-12-26",
+      "versao": "b1.2",
+      "data": "2026-12-28",
       "resumo": {
         "en": "A real railway in Dirt Town: mark the line with stakes, lay the track and haul your ore by train.",
         "pt": "Ferrovia de verdade no Dirt Town: marque a linha com estacas, monte os trilhos e leve minério de trem."
       },
       "download": "https://www.nexusmods.com/dirttown/mods/756",
       "historico": [
+        {
+          "versao": "b1.2",
+          "data": "2026-12-28",
+          "itens": {
+            "en": [
+              "In-game text in English, or in Portuguese when the game is in Portuguese.",
+              "Fixed: coupled wagons drifted apart and were left behind after reopening the map.",
+              "A wagon that is really stuck now uncouples, with a message."
+            ],
+            "pt": [
+              "Textos do jogo em português ou em inglês, conforme o idioma do jogo.",
+              "Corrigido: vagões engatados se afastavam e ficavam para trás ao reabrir o mapa.",
+              "Um vagão que fica mesmo preso agora solta o engate, com aviso na tela."
+            ]
+          }
+        },
         {
           "versao": "b1.1",
           "data": "2026-12-26",

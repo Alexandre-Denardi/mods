@@ -68,7 +68,7 @@
 <li><b>Install {{nome}}.</b> On the <a href="https://www.nexusmods.com/dirttown/mods/756?tab=files">{{nome}} page</a>, click Mod manager download. Then enable the mod in Vortex.</li>
 </ol>
 <h3>Check before you play</h3>
-<p>Start the game and stop at the menu. “Mod Loader active” should appear at the bottom, with at least 2 mods installed: {{nome}} counts as two. The MODS page should accept {{nome}}. On a map, the locomotive is in the shop as “Locomotiva”.</p>
+<p>Start the game and stop at the menu. “Mod Loader active” should appear at the bottom, with at least 2 mods installed: {{nome}} counts as two. The MODS page should accept {{nome}}. On a map, the locomotive is in the shop as “Locomotive”.</p>
 <p class="aviso"><b>If the game refuses the mod, do not open the map.</b> A map saved without the mod loaded can lose the load in the wagons.</p>
 <h3>If it does not show up</h3>
 <ul>
@@ -87,7 +87,7 @@
 <li><b>Turn on track mode.</b> Press <kbd>Ctrl+T</kbd> on foot. A preview of the track appears on the ground, with its length, curve and slope. Track mode turns off when you close the game.</li>
 <li><b>Prepare the ground.</b> Level it and add gravel until the preview is no longer red. With <kbd>E</kbd>, in track mode, your machines' grade follows the curve and height of the track instead of the straight line between stakes.</li>
 <li><b>Adjust the height if you need to.</b> <kbd>.</kbd> raises and <kbd>,</kbd> lowers the line by 5 cm per press.</li>
-<li><b>Buy track modules.</b> The 10 m track module (“Modulo de via 10 m”) is under Materials in the shop, for $700. Drag it with the chain until it is within 15 m of you.</li>
+<li><b>Buy track modules.</b> The 10 m track module is under Materials in the shop, for $700. Drag it with the chain until it is within 15 m of you.</li>
 <li><b>Lay the track.</b> <kbd>Ctrl+Enter</kbd> uses one module and lays the green stretch, 10.8 m long. The module adds any gravel missing up to the height of the line.</li>
 <li><b>Put the train on.</b> Bring the locomotive within 5 m of the track, unhitch it and press <kbd>Ctrl+Y</kbd> beside it. Do the same with each wagon.</li>
 </ol>
@@ -131,10 +131,10 @@
 <h2>Locomotive and wagons</h2>
 <p>Everything is sold in the game's shop, under its Portuguese name for now. Once on the rails, a vehicle does not leave them.</p>
 <div class="frota">
-<div><img src="{{raiz}}img/locomotiva.png" alt="Red diesel locomotive"><h3>Locomotive</h3><p>In the shop: “Locomotiva”</p><p>$50,000, 20 t</p><p>Pulls up to 10 wagons. The coupling is at the rear.</p></div>
-<div><img src="{{raiz}}img/descarga.png" alt="Orange wagon with a side belt"><h3>Unloading wagon</h3><p>In the shop: “Vagao de descarga”</p><p>$25,000, 9 t empty, 17.7 m³</p><p>Carries ore or gravel. A belt underneath throws the load beside the track. Turn it on from the wagon's panel, on foot.</p></div>
-<div><img src="{{raiz}}img/construtor.png" alt="Yellow track builder wagon with a gantry and blade"><h3>Track builder wagon</h3><p>In the shop: “Vagao construtor de via”</p><p>$30,000, 14 t</p><p>Goes ahead of the locomotive and extends the track.</p></div>
-<div><img src="{{raiz}}img/modulo.png" alt="Section of track with sleepers"><h3>10 m track module</h3><p>In the shop: “Modulo de via 10 m”</p><p>$700, 1.4 t</p><p>Rails and sleepers for 10.8 m of track.</p></div>
+<div><img src="{{raiz}}img/locomotiva.png" alt="Red diesel locomotive"><h3>Locomotive</h3><p>$50,000, 20 t</p><p>Pulls up to 10 wagons. The coupling is at the rear.</p></div>
+<div><img src="{{raiz}}img/descarga.png" alt="Orange wagon with a side belt"><h3>Unloading wagon</h3><p>$25,000, 9 t empty, 17.7 m³</p><p>Carries ore or gravel. A belt underneath throws the load beside the track. Turn it on from the wagon's panel, on foot.</p></div>
+<div><img src="{{raiz}}img/construtor.png" alt="Yellow track builder wagon with a gantry and blade"><h3>Track builder wagon</h3><p>$30,000, 14 t</p><p>Goes ahead of the locomotive and extends the track.</p></div>
+<div><img src="{{raiz}}img/modulo.png" alt="Section of track with sleepers"><h3>10 m track module</h3><p>$700, 1.4 t</p><p>Rails and sleepers for 10.8 m of track.</p></div>
 </div>
 </section>
 
@@ -184,19 +184,18 @@
 
 <section id="troubleshooting">
 <h2>Troubleshooting</h2>
-<p>In-game messages are in Portuguese for now, so they appear here as you will see them.</p>
 <div class="rolar"><table>
 <tr><th>What happens</th><th>What to do</th></tr>
 <tr><td>Track mode does not open</td><td>Press <kbd>Ctrl+T</kbd> on foot, outside any machine. Check that the menu shows “Mod Loader active” and that your game build is the one in the requirements.</td></tr>
 <tr><td>The <kbd>E</kbd> key does nothing</td><td>It only works on foot, with track mode on. Press <kbd>Ctrl+T</kbd> first.</td></tr>
-<tr><td>“As vias da nuvem e deste PC eram diferentes”<br>(track in the cloud and on this PC differ)</td><td>The mod used one version and kept the other in the <code>mod_configs</code> folder.</td></tr>
+<tr><td>“The track in the cloud and on this PC differed”</td><td>The mod used one version and kept the other in the <code>mod_configs</code> folder.</td></tr>
 <tr><td>The module is not under Materials</td><td>Check that the MODS page accepted the mod, then restart the game. The reload button is not enough.</td></tr>
-<tr><td>“Traga um Modulo de via 10 m para perto”<br>(bring a track module closer)</td><td>Bring a module within 15 m of you.</td></tr>
-<tr><td>“Nao reconheci as estacas do save”<br>(stakes from the save not recognized)</td><td>Remove the stakes in that group and plant them again.</td></tr>
-<tr><td>“Solte o vagao do trator antes de anexar”<br>(unhitch the wagon first)</td><td>Unhitch the wagon from the tractor and press <kbd>Ctrl+Y</kbd> again.</td></tr>
+<tr><td>“Bring a 10 m track module closer”</td><td>Bring a module within 15 m of you.</td></tr>
+<tr><td>“Could not read this group's saved sticks”</td><td>Remove the stakes in that group and plant them again.</td></tr>
+<tr><td>“Unhitch the wagon from the towing machine first”</td><td>Unhitch the wagon from the tractor and press <kbd>Ctrl+Y</kbd> again.</td></tr>
 <tr><td>The train does not move</td><td>Release the parking brake with <kbd>Space</kbd>. Then look for dirt on the rail or a loose wagon in the way. The on-screen message says what is blocking it.</td></tr>
-<tr><td>“Solo alto” (ground too high) or “Buraco” (hole)</td><td>The builder does not dig or fill. Dig or fill by the amount in the message.</td></tr>
-<tr><td>“Falta cascalho” (not enough gravel) or “Falta minerio de ferro” (not enough iron ore)</td><td>Load more into the wagons. The message says how many tonnes are needed.</td></tr>
+<tr><td>“Ground too high” or “Hole”</td><td>The builder does not dig or fill. Dig or fill by the amount in the message.</td></tr>
+<tr><td>“Not enough gravel” or “Not enough iron ore”</td><td>Load more into the wagons. The message says how many tonnes are needed.</td></tr>
 </table></div>
 <p>To report a bug, send your {{nome}} version, what you were doing and the <code>mods\modloader.log</code> file, copied before you restart the game. Remove anything personal from it, such as your Windows user name.</p>
 </section>
@@ -209,7 +208,7 @@
 <li>The game allows at most 20 vehicles and trailers per map, and the train's vehicles count toward that.</li>
 <li>The train cannot be longer than a closed loop of track.</li>
 <li>Track is stored outside the save, in the <code>player\dirttrain</code> folder of your profile, so Steam Cloud can carry it. Cloud sync has not been confirmed yet: when you change computers, also take <code>mod_configs\trem_pe_vias.txt</code> from the game folder.</li>
-<li>In-game names and messages are only in Portuguese.</li>
+<li>In-game text is in English, or in Portuguese when the game is in Portuguese. The key names in <code>mod_configs\trem_pe.ini</code> are in Portuguese, with English help.</li>
 </ul>
 </section>
 
